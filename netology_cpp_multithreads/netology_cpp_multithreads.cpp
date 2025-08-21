@@ -1,9 +1,6 @@
-﻿#include <iostream>
-
-using namespace std;
+﻿#include <stdio.h>
 
 int main() {
-   setlocale(LC_ALL, "Russian");
-
+   printf("Hello, world!\n");
    return 0;
 }
