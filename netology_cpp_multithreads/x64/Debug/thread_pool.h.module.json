@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\thread_pool.h.obj",
+            "outputs": [
+                "D:\\Portfolio\\netology_cpp_multithreads\\netology_cpp_multithreads\\x64\\Debug\\vc143.pdb",
+                "x64\\Debug\\",
+                "D:\\Portfolio\\netology_cpp_multithreads\\netology_cpp_multithreads\\x64\\Debug\\thread_pool.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "thread_pool.h",
+                    "source-path": "d:\\portfolio\\netology_cpp_multithreads\\netology_cpp_multithreads\\thread_pool.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

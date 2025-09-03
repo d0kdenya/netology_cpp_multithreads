@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\safe_queue.obj",
+            "outputs": [
+                "x64\\Debug\\safe_queue.h_D005C9D83B9C6EFE.ifc.dt.module.json",
+                "x64\\Debug\\safe_queue.h_D005C9D83B9C6EFE.ifc.dt.d.json",
+                "x64\\Debug\\safe_queue.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "D:\\Portfolio\\netology_cpp_multithreads\\netology_cpp_multithreads\\safe_queue.h",
+                    "source-path": "d:\\portfolio\\netology_cpp_multithreads\\netology_cpp_multithreads\\safe_queue.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
